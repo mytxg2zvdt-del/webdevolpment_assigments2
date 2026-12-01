@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 35px; color: #222; }
+        .container { max-width: 850px; margin: auto; border: 1px solid #ccc; border-radius: 12px; padding: 22px; }
+        h1 { color: red; font-size: 22px; text-align: center; font-style: italic; }
+        h3, p { text-align: center; }
+        hr { border: 0; border-top: 1px solid #ccc; }
+        .first { color: #111; }
+        .second { color: #c22; }
+        .nested { color: green; }
+        a { color: blue; }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>This my First website</h1>
+        <h3>This text is bold with size 5 The standard Lorem Ipsum Passage</h3>
+        <p><small>
+            "Lorem ipsum dolor sit amet consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+        </small></p>
+        <hr>
+        <strong><u>TASKS</u></strong>
+        <ul>
+            <li class="first">First task</li>
+            <li class="second">second task
+                <ol>
+                    <li class="nested">best item</li>
+                    <li class="nested">second item</li>
+                    <li class="nested">third item</li>
+                </ol>
+            </li>
+            <li>third task
+                <ul>
+                    <li><a href="page2.html#end">Click here</a></li>
+                </ul>
+            </li>
+        </ul>
+    </main>
+</body>
+</html>
